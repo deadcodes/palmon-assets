@@ -1,0 +1,547 @@
+{
+  "coordinateSystem": "glTF right-handed Y-up (converted from Unity)",
+  "forms": {
+    "base": {
+      "battlePrefab": "models/prefabs/p0700_pal_lod1_cd",
+      "battleScale": 1.0,
+      "bindPoints": [
+        "HH_LHand",
+        "HH_RHand",
+        "HH_back",
+        "HH_head",
+        "HH_hit",
+        "HH_mouth",
+        "HH_muzzle",
+        "HH_root",
+        "HH_sleep"
+      ],
+      "clips": [
+        {
+          "duration": 2.0,
+          "file": "base.battle.glb",
+          "label": "attack",
+          "lod": true,
+          "loop": false,
+          "name": "a0700_pal_lod_attack",
+          "rig": "battle"
+        },
+        {
+          "duration": 2.0,
+          "file": "base.battle.glb",
+          "label": "idle",
+          "lod": true,
+          "loop": true,
+          "name": "a0700_pal_lod_idle",
+          "rig": "battle"
+        },
+        {
+          "duration": 1.3333,
+          "file": "base.battle.glb",
+          "label": "run",
+          "lod": true,
+          "loop": true,
+          "name": "a0700_pal_lod_run",
+          "rig": "battle"
+        },
+        {
+          "duration": 3.0,
+          "file": "base.battle.glb",
+          "label": "skilla",
+          "lod": true,
+          "loop": false,
+          "name": "a0700_pal_lod_skilla",
+          "rig": "battle"
+        },
+        {
+          "duration": 1.3333,
+          "file": "base.battle.glb",
+          "label": "sleep",
+          "lod": true,
+          "loop": true,
+          "name": "a0700_pal_lod_sleep",
+          "rig": "battle"
+        },
+        {
+          "duration": 2.0,
+          "file": "base.battle.glb",
+          "label": "walk",
+          "lod": true,
+          "loop": true,
+          "name": "a0700_pal_lod_walk",
+          "rig": "battle"
+        },
+        {
+          "duration": 2.0,
+          "file": "base.glb",
+          "label": "idle",
+          "lod": false,
+          "loop": true,
+          "name": "a0700_pal_idle",
+          "rig": "showcase"
+        },
+        {
+          "duration": 10.0,
+          "file": "base.glb",
+          "label": "idlea",
+          "lod": false,
+          "loop": true,
+          "name": "a0700_pal_idlea",
+          "rig": "showcase"
+        }
+      ],
+      "display": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": 1.0
+      },
+      "displayPrefab": "models/prefabs/p0700_pal",
+      "effects": {
+        "models/prefabs/gfx_common_hit_water_01_cd": {
+          "anyLooping": false,
+          "estimatedDuration": 5.8,
+          "file": "_effects/gfx_common_hit_water_01_cd.json",
+          "particleSystems": 6,
+          "prefab": "models/prefabs/gfx_common_hit_water_01_cd",
+          "staticMeshes": 0,
+          "textures": [
+            "e_trail_346",
+            "e_wenli_105",
+            "e_wenli_333",
+            "et_ani_383",
+            "et_ani_386",
+            "et_glow_340",
+            "et_glow_38",
+            "et_mask_204"
+          ]
+        },
+        "models/prefabs/gfx_common_shield": {
+          "anyLooping": true,
+          "estimatedDuration": 10.0,
+          "file": "_effects/gfx_common_shield.json",
+          "particleSystems": 4,
+          "prefab": "models/prefabs/gfx_common_shield",
+          "staticMeshes": 0,
+          "textures": [
+            "e_trail_316",
+            "e_wenli_01"
+          ]
+        }
+      },
+      "file": "base.glb",
+      "files": {
+        "battle": "base.battle.glb",
+        "showcase": "base.glb"
+      },
+      "mesh": {
+        "joints": 56,
+        "nodes": 69,
+        "triangles": 9382
+      },
+      "name": "Tidewave Wyrm",
+      "persistentEffect": null,
+      "prefab": "models/prefabs/p0700_pal",
+      "skills": [
+        {
+          "actions": [
+            {
+              "action": "Animation",
+              "actionType": 2,
+              "anim": "attack",
+              "animType": 3,
+              "attackNum": 1,
+              "audio": null,
+              "bullets": [],
+              "clip": "a0700_pal_lod_attack",
+              "duration": 0.0,
+              "effects": [],
+              "target": "self",
+              "time": 0.0
+            },
+            {
+              "action": "Attack",
+              "actionType": 3,
+              "anim": "run",
+              "animType": 2,
+              "attackNum": 1,
+              "audio": null,
+              "bullets": [
+                {
+                  "bindPoint": null,
+                  "bindPointOffset": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "count": 1,
+                  "degree": 0.0,
+                  "duration": 2.0,
+                  "fireType": "linear",
+                  "followOffset": [
+                    0.0,
+                    0.0
+                  ],
+                  "followTarget": "target",
+                  "hitEffect": {
+                    "audio": null,
+                    "bindPoint": "HH_hit",
+                    "bindPoint1": null,
+                    "duration": 0.8,
+                    "hitHeight": 0.0,
+                    "id": 221,
+                    "offset": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "offset1": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "prefab": "models/prefabs/gfx_common_hit_water_01_cd",
+                    "scale": 1.0
+                  },
+                  "hitHeight": 0.0,
+                  "hitType": "lockTarget",
+                  "id": 244,
+                  "interval": 0.0,
+                  "moveType": "none",
+                  "prefab": null,
+                  "speed": 0.0
+                }
+              ],
+              "clip": null,
+              "duration": 0.0,
+              "effects": [],
+              "target": "self",
+              "time": 0.6
+            },
+            {
+              "action": "Attack",
+              "actionType": 3,
+              "anim": "run",
+              "animType": 2,
+              "attackNum": 2,
+              "audio": null,
+              "bullets": [
+                {
+                  "bindPoint": null,
+                  "bindPointOffset": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "count": 1,
+                  "degree": 0.0,
+                  "duration": 2.0,
+                  "fireType": "linear",
+                  "followOffset": [
+                    0.0,
+                    0.0
+                  ],
+                  "followTarget": "target",
+                  "hitEffect": {
+                    "audio": null,
+                    "bindPoint": "HH_hit",
+                    "bindPoint1": null,
+                    "duration": 0.8,
+                    "hitHeight": 0.0,
+                    "id": 221,
+                    "offset": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "offset1": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "prefab": "models/prefabs/gfx_common_hit_water_01_cd",
+                    "scale": 1.0
+                  },
+                  "hitHeight": 0.0,
+                  "hitType": "lockTarget",
+                  "id": 244,
+                  "interval": 0.0,
+                  "moveType": "none",
+                  "prefab": null,
+                  "speed": 0.0
+                }
+              ],
+              "clip": null,
+              "duration": 0.0,
+              "effects": [],
+              "target": "self",
+              "time": 1.2
+            },
+            {
+              "action": "SkillEnd",
+              "actionType": 6,
+              "anim": "run",
+              "animType": 2,
+              "attackNum": 1,
+              "audio": null,
+              "bullets": [],
+              "clip": null,
+              "duration": 0.0,
+              "effects": [],
+              "target": "self",
+              "time": 2.0
+            }
+          ],
+          "buffs": [],
+          "damageTimes": [
+            0.6,
+            1.2
+          ],
+          "damageType": 1,
+          "duration": 0.0,
+          "hitEffect": null,
+          "name": "Wavefin Slam",
+          "showType": 1,
+          "skillId": 13542101,
+          "timelineId": 255
+        },
+        {
+          "actions": [
+            {
+              "action": "Animation",
+              "actionType": 2,
+              "anim": "skillA",
+              "animType": 4,
+              "attackNum": 1,
+              "audio": null,
+              "bullets": [],
+              "clip": "a0700_pal_lod_skilla",
+              "duration": 0.0,
+              "effects": [],
+              "target": "self",
+              "time": 0.0
+            },
+            {
+              "action": "Attack",
+              "actionType": 3,
+              "anim": "walk",
+              "animType": 8,
+              "attackNum": 1,
+              "audio": null,
+              "bullets": [
+                {
+                  "bindPoint": null,
+                  "bindPointOffset": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "count": 1,
+                  "degree": 0.0,
+                  "duration": 3.0,
+                  "fireType": "linear",
+                  "followOffset": [
+                    0.0,
+                    0.0
+                  ],
+                  "followTarget": "target",
+                  "hitEffect": {
+                    "audio": null,
+                    "bindPoint": "HH_hit",
+                    "bindPoint1": null,
+                    "duration": 0.8,
+                    "hitHeight": 0.0,
+                    "id": 221,
+                    "offset": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "offset1": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "prefab": "models/prefabs/gfx_common_hit_water_01_cd",
+                    "scale": 1.0
+                  },
+                  "hitHeight": 0.0,
+                  "hitType": "lockTarget",
+                  "id": 245,
+                  "interval": 0.0,
+                  "moveType": "none",
+                  "prefab": null,
+                  "speed": 0.0
+                }
+              ],
+              "clip": null,
+              "duration": 0.0,
+              "effects": [],
+              "target": "self",
+              "time": 0.6
+            },
+            {
+              "action": "Attack",
+              "actionType": 3,
+              "anim": "run",
+              "animType": 2,
+              "attackNum": 2,
+              "audio": null,
+              "bullets": [
+                {
+                  "bindPoint": null,
+                  "bindPointOffset": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "count": 1,
+                  "degree": 0.0,
+                  "duration": 3.0,
+                  "fireType": "linear",
+                  "followOffset": [
+                    0.0,
+                    0.0
+                  ],
+                  "followTarget": "target",
+                  "hitEffect": {
+                    "audio": null,
+                    "bindPoint": "HH_hit",
+                    "bindPoint1": null,
+                    "duration": 0.8,
+                    "hitHeight": 0.0,
+                    "id": 221,
+                    "offset": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "offset1": [
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    "prefab": "models/prefabs/gfx_common_hit_water_01_cd",
+                    "scale": 1.0
+                  },
+                  "hitHeight": 0.0,
+                  "hitType": "lockTarget",
+                  "id": 245,
+                  "interval": 0.0,
+                  "moveType": "none",
+                  "prefab": null,
+                  "speed": 0.0
+                }
+              ],
+              "clip": null,
+              "duration": 0.0,
+              "effects": [],
+              "target": "self",
+              "time": 2.1
+            },
+            {
+              "action": "SkillEnd",
+              "actionType": 6,
+              "anim": "run",
+              "animType": 2,
+              "attackNum": 1,
+              "audio": null,
+              "bullets": [],
+              "clip": null,
+              "duration": 0.0,
+              "effects": [],
+              "target": "self",
+              "time": 3.0
+            }
+          ],
+          "buffs": [
+            {
+              "applyEffect": null,
+              "counterEffect": null,
+              "duration": 10.0,
+              "expireEffect": null,
+              "firstTick": 0.0,
+              "gainType": 0,
+              "id": 10279,
+              "interval": 0.0,
+              "loopEffect": {
+                "audio": null,
+                "bindPoint": "HH_hit",
+                "bindPoint1": null,
+                "duration": 10.0,
+                "hitHeight": 0.0,
+                "id": 51,
+                "offset": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "offset1": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "prefab": "models/prefabs/gfx_common_shield",
+                "scale": 1.0
+              },
+              "targets": [
+                2
+              ],
+              "type": 248
+            }
+          ],
+          "damageTimes": [
+            0.6,
+            2.1
+          ],
+          "damageType": 1,
+          "duration": 0.0,
+          "hitEffect": null,
+          "name": "Tidal Crash",
+          "showType": 2,
+          "skillId": 13542201,
+          "timelineId": 256
+        },
+        {
+          "actions": [],
+          "buffs": [
+            {
+              "applyEffect": null,
+              "counterEffect": null,
+              "duration": 120.0,
+              "expireEffect": null,
+              "firstTick": 0.0,
+              "gainType": 0,
+              "id": 1028001,
+              "interval": 0.0,
+              "loopEffect": null,
+              "targets": [],
+              "type": 243
+            }
+          ],
+          "damageTimes": [],
+          "damageType": 1,
+          "duration": 0.0,
+          "hitEffect": null,
+          "name": "Abyssal Guardian",
+          "showType": 3,
+          "skillId": 13542301,
+          "timelineId": 0
+        }
+      ],
+      "skins": []
+    }
+  },
+  "heroId": 205042,
+  "skippedForms": {
+    "evolved": "model hash 757602046 is not in Resources.lua (unreleased or sentinel)",
+    "super": "model hash 757602046 is not in Resources.lua (unreleased or sentinel)"
+  },
+  "sourceVersion": "rv526"
+}
