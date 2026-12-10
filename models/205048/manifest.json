@@ -62,6 +62,15 @@
           "rig": "battle"
         },
         {
+          "duration": 3.8,
+          "file": "base.battle.glb",
+          "label": "skilla",
+          "lod": true,
+          "loop": false,
+          "name": "a0760_pel_lod_skilla",
+          "rig": "battle"
+        },
+        {
           "duration": 2.0,
           "file": "base.glb",
           "label": "idle",
@@ -78,15 +87,6 @@
           "loop": true,
           "name": "a0760_pal_idlea",
           "rig": "showcase"
-        },
-        {
-          "duration": 3.8,
-          "file": "base.battle.glb",
-          "label": "a0760_pel_lod_skilla",
-          "lod": false,
-          "loop": false,
-          "name": "a0760_pel_lod_skilla",
-          "rig": "battle"
         }
       ],
       "display": {
@@ -289,7 +289,7 @@
               "attackNum": 1,
               "audio": null,
               "bullets": [],
-              "clip": "a0760_pal_lod_skilla",
+              "clip": "a0760_pel_lod_skilla",
               "duration": 0.0,
               "effects": [],
               "target": "self",
