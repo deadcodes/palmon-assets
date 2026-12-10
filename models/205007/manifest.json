@@ -471,7 +471,16 @@
           "timelineId": 0
         }
       ],
-      "skins": []
+      "skins": [
+        {
+          "id": 20500701,
+          "label": "Prismatic 1",
+          "textures": {
+            "battle": "skins/base-20500701-battle.png",
+            "showcase": "skins/base-20500701-showcase.png"
+          }
+        }
+      ]
     },
     "evolved": {
       "battlePrefab": "models/prefabs/p0221_pal_lod1_cd",
@@ -570,7 +579,7 @@
           "rig": "showcase"
         },
         {
-          "duration": 4.3333,
+          "duration": 5.5,
           "file": "evolved.glb",
           "label": "idlea",
           "lod": false,
@@ -949,7 +958,16 @@
           "timelineId": 0
         }
       ],
-      "skins": []
+      "skins": [
+        {
+          "id": 20500701,
+          "label": "Prismatic 1",
+          "textures": {
+            "battle": "skins/evolved-20500701-battle.png",
+            "showcase": "skins/evolved-20500701-showcase.png"
+          }
+        }
+      ]
     },
     "super": {
       "battlePrefab": "models/prefabs/p0222_pal_lod1_cd",
@@ -1146,6 +1164,20 @@
               "time": 0.0
             },
             {
+              "action": "Audio",
+              "actionType": 4,
+              "anim": "run",
+              "animType": 2,
+              "attackNum": 1,
+              "audio": "audio/p0221_attack",
+              "bullets": [],
+              "clip": null,
+              "duration": 10.0,
+              "effects": [],
+              "target": "self",
+              "time": 0.0
+            },
+            {
               "action": "Attack",
               "actionType": 3,
               "anim": "run",
@@ -1241,6 +1273,20 @@
               "bullets": [],
               "clip": "a0222_pal_lod_skilla",
               "duration": 0.0,
+              "effects": [],
+              "target": "self",
+              "time": 0.0
+            },
+            {
+              "action": "Audio",
+              "actionType": 4,
+              "anim": "run",
+              "animType": 2,
+              "attackNum": 1,
+              "audio": "audio/p0222_skillA",
+              "bullets": [],
+              "clip": null,
+              "duration": 10.0,
               "effects": [],
               "target": "self",
               "time": 0.0
@@ -1393,9 +1439,18 @@
           "timelineId": 0
         }
       ],
-      "skins": []
+      "skins": [
+        {
+          "id": 20500701,
+          "label": "Prismatic 1",
+          "textures": {
+            "battle": "skins/super-20500701-battle.png",
+            "showcase": "skins/super-20500701-showcase.png"
+          }
+        }
+      ]
     }
   },
   "heroId": 205007,
-  "sourceVersion": "v0.5.417_251"
+  "sourceVersion": "rv536"
 }

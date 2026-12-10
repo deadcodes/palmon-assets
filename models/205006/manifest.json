@@ -642,7 +642,16 @@
           "timelineId": 0
         }
       ],
-      "skins": []
+      "skins": [
+        {
+          "id": 20500601,
+          "label": "Prismatic 1",
+          "textures": {
+            "battle": "skins/base-20500601-battle.png",
+            "showcase": "skins/base-20500601-showcase.png"
+          }
+        }
+      ]
     },
     "evolved": {
       "battlePrefab": "models/prefabs/p0311_pal_lod1_cd",
@@ -1391,7 +1400,16 @@
           "timelineId": 0
         }
       ],
-      "skins": []
+      "skins": [
+        {
+          "id": 20500601,
+          "label": "Prismatic 1",
+          "textures": {
+            "battle": "skins/evolved-20500601-battle.png",
+            "showcase": "skins/evolved-20500601-showcase.png"
+          }
+        }
+      ]
     },
     "super": {
       "battlePrefab": "models/prefabs/p0312_pal_lod1_cd",
@@ -2029,9 +2047,18 @@
           "timelineId": 0
         }
       ],
-      "skins": []
+      "skins": [
+        {
+          "id": 20500601,
+          "label": "Prismatic 1",
+          "textures": {
+            "battle": "skins/super-20500601-battle.png",
+            "showcase": "skins/super-20500601-showcase.png"
+          }
+        }
+      ]
     }
   },
   "heroId": 205006,
-  "sourceVersion": "v0.5.417_251"
+  "sourceVersion": "rv536"
 }

@@ -529,7 +529,24 @@
           "timelineId": 0
         }
       ],
-      "skins": []
+      "skins": [
+        {
+          "id": 20500801,
+          "label": "Prismatic 1",
+          "textures": {
+            "battle": "skins/base-20500801-battle.png",
+            "showcase": "skins/base-20500801-showcase.png"
+          }
+        },
+        {
+          "id": 20500802,
+          "label": "Prismatic 2",
+          "textures": {
+            "battle": "skins/base-20500802-battle.png",
+            "showcase": "skins/base-20500802-showcase.png"
+          }
+        }
+      ]
     },
     "evolved": {
       "battlePrefab": "models/prefabs/p0331_pal_lod1_cd",
@@ -983,7 +1000,24 @@
           "timelineId": 0
         }
       ],
-      "skins": []
+      "skins": [
+        {
+          "id": 20500801,
+          "label": "Prismatic 1",
+          "textures": {
+            "battle": "skins/evolved-20500801-battle.png",
+            "showcase": "skins/evolved-20500801-showcase.png"
+          }
+        },
+        {
+          "id": 20500802,
+          "label": "Prismatic 2",
+          "textures": {
+            "battle": "skins/evolved-20500802-battle.png",
+            "showcase": "skins/evolved-20500802-showcase.png"
+          }
+        }
+      ]
     },
     "super": {
       "battlePrefab": "models/prefabs/p0332_pal_lod1_cd",
@@ -1158,6 +1192,20 @@
               "time": 0.0
             },
             {
+              "action": "Audio",
+              "actionType": 4,
+              "anim": "run",
+              "animType": 2,
+              "attackNum": 1,
+              "audio": "audio/p0332_attack",
+              "bullets": [],
+              "clip": null,
+              "duration": 10.0,
+              "effects": [],
+              "target": "self",
+              "time": 0.0
+            },
+            {
               "action": "Attack",
               "actionType": 3,
               "anim": "run",
@@ -1253,6 +1301,20 @@
               "bullets": [],
               "clip": "a0332_pal_lod_skilla",
               "duration": 0.0,
+              "effects": [],
+              "target": "self",
+              "time": 0.0
+            },
+            {
+              "action": "Audio",
+              "actionType": 4,
+              "anim": "run",
+              "animType": 2,
+              "attackNum": 1,
+              "audio": "audio/p0332_skillA",
+              "bullets": [],
+              "clip": null,
+              "duration": 10.0,
               "effects": [],
               "target": "self",
               "time": 0.0
@@ -1405,9 +1467,26 @@
           "timelineId": 0
         }
       ],
-      "skins": []
+      "skins": [
+        {
+          "id": 20500801,
+          "label": "Prismatic 1",
+          "textures": {
+            "battle": "skins/super-20500801-battle.png",
+            "showcase": "skins/super-20500801-showcase.png"
+          }
+        },
+        {
+          "id": 20500802,
+          "label": "Prismatic 2",
+          "textures": {
+            "battle": "skins/super-20500802-battle.png",
+            "showcase": "skins/super-20500802-showcase.png"
+          }
+        }
+      ]
     }
   },
   "heroId": 205008,
-  "sourceVersion": "v0.5.417_251"
+  "sourceVersion": "rv536"
 }
