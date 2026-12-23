@@ -1,0 +1,44 @@
+{
+  "backdrop": "backdrops/WorldBoss_pic_bg_6.png",
+  "bossId": 6,
+  "camera": {
+    "eulerAngles": [
+      12.964,
+      180.0,
+      0.0
+    ],
+    "fov": 36.0,
+    "position": [
+      0.0,
+      1.52,
+      7.13
+    ]
+  },
+  "clips": [
+    {
+      "duration": 1.0667,
+      "name": "a0014_boss_idle"
+    },
+    {
+      "duration": 3.1333,
+      "name": "a0014_boss_idlea"
+    }
+  ],
+  "coordinateSystem": "glTF right-handed Y-up (converted from Unity)",
+  "file": "model.glb",
+  "prefab": "models/prefabs/p0014_boss",
+  "quality": 6,
+  "render": {
+    "clip": "idle",
+    "composite": "hero.webp",
+    "model": "hero-model.webp",
+    "size": [
+      1080,
+      1980
+    ],
+    "time": 1.0,
+    "tool": "tools/boss-pet-render/index.html"
+  },
+  "scale": 0.52,
+  "sourceVersion": "rv548"
+}
