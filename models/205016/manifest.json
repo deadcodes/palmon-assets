@@ -452,16 +452,16 @@
           "id": 20501601,
           "label": "Prismatic 1",
           "textures": {
-            "battle": "skins/base-20501601-battle.png",
-            "showcase": "skins/base-20501601-showcase.png"
+            "battle": "skins/base-20501601-battle.webp",
+            "showcase": "skins/base-20501601-showcase.webp"
           }
         },
         {
           "id": 20501602,
           "label": "Prismatic 2",
           "textures": {
-            "battle": "skins/base-20501602-battle.png",
-            "showcase": "skins/base-20501602-showcase.png"
+            "battle": "skins/base-20501602-battle.webp",
+            "showcase": "skins/base-20501602-showcase.webp"
           }
         }
       ]
@@ -917,16 +917,16 @@
           "id": 20501601,
           "label": "Prismatic 1",
           "textures": {
-            "battle": "skins/evolved-20501601-battle.png",
-            "showcase": "skins/evolved-20501601-showcase.png"
+            "battle": "skins/evolved-20501601-battle.webp",
+            "showcase": "skins/evolved-20501601-showcase.webp"
           }
         },
         {
           "id": 20501602,
           "label": "Prismatic 2",
           "textures": {
-            "battle": "skins/evolved-20501602-battle.png",
-            "showcase": "skins/evolved-20501602-showcase.png"
+            "battle": "skins/evolved-20501602-battle.webp",
+            "showcase": "skins/evolved-20501602-showcase.webp"
           }
         }
       ]

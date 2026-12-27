@@ -554,16 +554,16 @@
           "id": 20500401,
           "label": "Prismatic 1",
           "textures": {
-            "battle": "skins/base-20500401-battle.png",
-            "showcase": "skins/base-20500401-showcase.png"
+            "battle": "skins/base-20500401-battle.webp",
+            "showcase": "skins/base-20500401-showcase.webp"
           }
         },
         {
           "id": 20500402,
           "label": "Prismatic 2",
           "textures": {
-            "battle": "skins/base-20500402-battle.png",
-            "showcase": "skins/base-20500402-showcase.png"
+            "battle": "skins/base-20500402-battle.webp",
+            "showcase": "skins/base-20500402-showcase.webp"
           }
         }
       ]
@@ -1114,16 +1114,16 @@
           "id": 20500401,
           "label": "Prismatic 1",
           "textures": {
-            "battle": "skins/evolved-20500401-battle.png",
-            "showcase": "skins/evolved-20500401-showcase.png"
+            "battle": "skins/evolved-20500401-battle.webp",
+            "showcase": "skins/evolved-20500401-showcase.webp"
           }
         },
         {
           "id": 20500402,
           "label": "Prismatic 2",
           "textures": {
-            "battle": "skins/evolved-20500402-battle.png",
-            "showcase": "skins/evolved-20500402-showcase.png"
+            "battle": "skins/evolved-20500402-battle.webp",
+            "showcase": "skins/evolved-20500402-showcase.webp"
           }
         }
       ]
@@ -1755,16 +1755,16 @@
           "id": 20500401,
           "label": "Prismatic 1",
           "textures": {
-            "battle": "skins/super-20500401-battle.png",
-            "showcase": "skins/super-20500401-showcase.png"
+            "battle": "skins/super-20500401-battle.webp",
+            "showcase": "skins/super-20500401-showcase.webp"
           }
         },
         {
           "id": 20500402,
           "label": "Prismatic 2",
           "textures": {
-            "battle": "skins/super-20500402-battle.png",
-            "showcase": "skins/super-20500402-showcase.png"
+            "battle": "skins/super-20500402-battle.webp",
+            "showcase": "skins/super-20500402-showcase.webp"
           }
         }
       ]

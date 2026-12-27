@@ -512,21 +512,21 @@
           "id": 20500201,
           "label": "Prismatic 1",
           "textures": {
-            "showcase": "skins/base-20500201-showcase.png"
+            "showcase": "skins/base-20500201-showcase.webp"
           }
         },
         {
           "id": 20500202,
           "label": "Prismatic 2",
           "textures": {
-            "showcase": "skins/base-20500202-showcase.png"
+            "showcase": "skins/base-20500202-showcase.webp"
           }
         },
         {
           "id": 20500203,
           "label": "Prismatic 3",
           "textures": {
-            "showcase": "skins/base-20500203-showcase.png"
+            "showcase": "skins/base-20500203-showcase.webp"
           }
         }
       ]
@@ -1085,24 +1085,24 @@
           "id": 20500201,
           "label": "Prismatic 1",
           "textures": {
-            "battle": "skins/evolved-20500201-battle.png",
-            "showcase": "skins/evolved-20500201-showcase.png"
+            "battle": "skins/evolved-20500201-battle.webp",
+            "showcase": "skins/evolved-20500201-showcase.webp"
           }
         },
         {
           "id": 20500202,
           "label": "Prismatic 2",
           "textures": {
-            "battle": "skins/evolved-20500202-battle.png",
-            "showcase": "skins/evolved-20500202-showcase.png"
+            "battle": "skins/evolved-20500202-battle.webp",
+            "showcase": "skins/evolved-20500202-showcase.webp"
           }
         },
         {
           "id": 20500203,
           "label": "Prismatic 3",
           "textures": {
-            "battle": "skins/evolved-20500203-battle.png",
-            "showcase": "skins/evolved-20500203-showcase.png"
+            "battle": "skins/evolved-20500203-battle.webp",
+            "showcase": "skins/evolved-20500203-showcase.webp"
           }
         }
       ]
@@ -1670,24 +1670,24 @@
           "id": 20500201,
           "label": "Prismatic 1",
           "textures": {
-            "battle": "skins/super-20500201-battle.png",
-            "showcase": "skins/super-20500201-showcase.png"
+            "battle": "skins/super-20500201-battle.webp",
+            "showcase": "skins/super-20500201-showcase.webp"
           }
         },
         {
           "id": 20500202,
           "label": "Prismatic 2",
           "textures": {
-            "battle": "skins/super-20500202-battle.png",
-            "showcase": "skins/super-20500202-showcase.png"
+            "battle": "skins/super-20500202-battle.webp",
+            "showcase": "skins/super-20500202-showcase.webp"
           }
         },
         {
           "id": 20500203,
           "label": "Prismatic 3",
           "textures": {
-            "battle": "skins/super-20500203-battle.png",
-            "showcase": "skins/super-20500203-showcase.png"
+            "battle": "skins/super-20500203-battle.webp",
+            "showcase": "skins/super-20500203-showcase.webp"
           }
         }
       ]

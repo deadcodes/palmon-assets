@@ -423,8 +423,8 @@
           "id": 20502801,
           "label": "Prismatic 1",
           "textures": {
-            "battle": "skins/base-20502801-battle.png",
-            "showcase": "skins/base-20502801-showcase.png"
+            "battle": "skins/base-20502801-battle.webp",
+            "showcase": "skins/base-20502801-showcase.webp"
           }
         }
       ]
@@ -879,8 +879,8 @@
           "id": 20502801,
           "label": "Prismatic 1",
           "textures": {
-            "battle": "skins/evolved-20502801-battle.png",
-            "showcase": "skins/evolved-20502801-showcase.png"
+            "battle": "skins/evolved-20502801-battle.webp",
+            "showcase": "skins/evolved-20502801-showcase.webp"
           }
         }
       ]
